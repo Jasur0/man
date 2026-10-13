@@ -1,16 +1,48 @@
-*{
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@400;600;700&display=swap");
+
+:root {
+  --bg: #0b111b;
+  --bg-soft: #0f1724;
+  --panel: #121d2b;
+  --text: #f5f7fb;
+  --muted: #9db0c8;
+  --accent: #94ff00;
+  --border: rgba(255, 255, 255, 0.09);
+  --shadow: 0 20px 45px rgba(0, 0, 0, 0.26);
+}
+
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .container {
-  max-width: 1152px;
+  max-width: 1200px;
   width: 100%;
   margin: 0 auto;
-  padding: 0px 12px;
+  padding: 0 16px;
 }
 
 body {
-  background-color: #1f252e;
+  font-family: "Manrope", sans-serif;
+  background: radial-gradient(circle at 0% 0%, #1a2a42 0%, transparent 40%),
+    radial-gradient(circle at 100% 100%, #1f2038 0%, transparent 30%), var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+a,
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+#root {
+  overflow: hidden;
 }

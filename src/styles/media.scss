@@ -1,151 +1,225 @@
-@media screen and (max-width: 1113px) {
-  .home__left_name {
-    font-size: 40px;
-    & span {
-      font-size: 25px;
-    }
+@media screen and (max-width: 1200px) {
+  .container {
+    padding: 0 20px;
   }
-  .home__rigth {
-    width: 400px;
-    height: 400px;
-  }
-  .sites {
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 30px;
-  }
-  .contact {
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-  }
-  .footer__email {
-    width: 50%;
 
-    & input,
-    button {
-      width: 100%;
-    }
+  .home,
+  .services,
+  .about,
+  .sites,
+  .testimonials,
+  .contact {
+    margin-top: 88px;
   }
-  .footer__coment {
-    width: 50%;
+
+  .home {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .home__rigth {
+    justify-self: start;
+    width: min(520px, 100%);
+  }
+
+  .services__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .contact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media screen and (max-width: 840px) {
-  .home {
-    flex-direction: column-reverse;
-    gap: 40px;
+@media screen and (max-width: 992px) {
+  .nav__inner {
+    gap: 12px;
   }
-  .about {
-    flex-direction: column;
-    gap: 60px;
 
-    &__left {
-      width: 70%;
-    }
-    &__right {
-      width: 70%;
-    }
+  .nav__menu {
+    gap: 14px;
   }
-  .sites {
-    gap: 60px;
-    & a {
-      width: 60%;
-      height: auto;
-      padding-bottom: 40px;
-    }
+
+  .nav__brand {
+    font-size: 22px;
   }
-  .contact {
-    gap: 60px;
-    &__box {
-      width: 60%;
-      height: auto;
-      padding-bottom: 40px;
-    }
+
+  .home__left_lead {
+    max-width: 100%;
   }
-  .footer__coment {
-    height: 250px;
+
+  .home__stats {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .home__stats div {
+    min-width: 0;
   }
 }
 
-@media screen and (max-width: 550px) {
-  .home {
-    margin-top: 50px;
+@media screen and (max-width: 860px) {
+  .container {
+    padding: 0 16px;
   }
-  .nav h3 {
-    font-size: 26px;
-  }
-  .home__left_name {
-    font-size: 35px;
-    & span {
-      font-size: 20px;
-    }
-  }
-  .home__rigth {
-    width: 95vw;
-    height: auto;
-  }
-  .about {
-    flex-direction: column;
-    gap: 60px;
-    margin-top: 50px;
 
-    &__left {
-      width: 80%;
-    }
-    &__right {
-      width: 80%;
-    }
+  .nav__menu,
+  .nav__cta {
+    display: none;
   }
-  .sites {
-    margin-top: 120px;
-    gap: 60px;
-    & h3 {
-      font-size: 30px;
-      margin-bottom: 30px;
-    }
-    & a {
-      width: 80%;
-      height: auto;
-      padding-bottom: 50px;
-    }
-  }
-  .contact {
-    gap: 60px;
 
-    & h4 {
-      font-size: 30px;
-      margin-bottom: 30px;
-    }
-    &__box {
-      width: 80%;
-      height: auto;
-      padding-bottom: 50px;
-    }
+  .nav {
+    padding: 14px 0;
   }
+
+  .nav__inner {
+    justify-content: center;
+  }
+
+  .home,
+  .services,
+  .about,
+  .sites,
+  .testimonials,
+  .contact,
   .footer {
-    & .container {
-      flex-direction: column-reverse;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-    }
+    margin-top: 68px;
+  }
 
+  .home {
+    gap: 24px;
+  }
 
-    &__email {
-      gap: 10px;
+  .home__left_name {
+    font-size: clamp(32px, 8vw, 46px);
+  }
 
-      & input, button {
-        width: 70vw;
-      }
-    }
+  .home__left_name span {
+    font-size: clamp(18px, 5vw, 26px);
+  }
 
-    &__coment {
-      height: 150px;
-      width: 70vw;
-    }
+  .home__left_location p {
+    font-size: 15px;
+    word-break: break-word;
+  }
+
+  .home__left_btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .home__rigth {
+    justify-self: center;
+  }
+
+  .services__card,
+  .testimonials__card,
+  .contact__box {
+    padding: 20px;
+  }
+
+  .sites__box h4,
+  .testimonials__card h4 {
+    font-size: 20px;
+  }
+
+  .footer {
+    padding: 40px 0;
+  }
+
+  .footer .container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__coment {
+    min-height: 190px;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .services__grid,
+  .contact,
+  .home__stats {
+    grid-template-columns: 1fr;
+  }
+
+  .home__left,
+  .about__right {
+    align-items: center;
+    text-align: center;
+  }
+
+  .home__left_location {
+    width: 100%;
+  }
+
+  .home__left_location p {
+    justify-content: center;
+  }
+
+  .home__left_networc {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .about {
+    gap: 22px;
+  }
+
+  .sites__box img {
+    height: 170px;
+  }
+
+  .testimonials__card p {
+    font-size: 16px;
+  }
+
+  .swiper-button-prev,
+  .swiper-button-next {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .nav__brand {
+    font-size: 20px;
+  }
+
+  .home,
+  .services,
+  .about,
+  .sites,
+  .testimonials,
+  .contact,
+  .footer {
+    margin-top: 56px;
+  }
+
+  .services h3,
+  .about__right_title,
+  .sites h3,
+  .testimonials h3,
+  .contact h4 {
+    font-size: 28px;
+  }
+
+  .home__left_hello {
+    font-size: 12px;
+  }
+
+  .home__left_lead,
+  .about__right_text,
+  .sites__box p,
+  .contact__box p {
+    font-size: 14px;
   }
 }
